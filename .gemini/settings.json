@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dice roll": {
+      "command": "python",
+      "args": ["mcpserver.py"]
+      },
+      "timeout": 15000
+    }
+}
