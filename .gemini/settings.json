@@ -1,9 +1,8 @@
 {
   "mcpServers": {
-    "dice roll": {
+    "yt-transcript": {
       "command": "python",
-      "args": ["mcpserver.py"]
-      },
-      "timeout": 15000
+      "args": ["server.py"]
+      }
     }
 }
